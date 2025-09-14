@@ -1,0 +1,26 @@
+<app-encabezaso-component />
+
+<main>
+  <div id="dashboard">
+    <app-dashboard-elemento
+      [imagen]="{ src: 'estado.png', alt: 'simbolo estado' }"
+      titulo="Estado del Servidor"
+    >
+      <app-estado-servidor />
+    </app-dashboard-elemento>
+
+      <app-dashboard-elemento
+      [imagen]="{ src: 'globo.png', alt: 'un globo' }"
+      titulo="Tráfico"
+    >
+      <app-trafico />
+    </app-dashboard-elemento>
+
+      <app-dashboard-elemento
+      [imagen]="{ src: 'lista.png', alt: 'Lista de elementos' }"
+      titulo="Registros de Soporte"
+    >
+      <app-registros />
+    </app-dashboard-elemento>
+  </div>
+</main>
