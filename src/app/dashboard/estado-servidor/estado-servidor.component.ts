@@ -9,7 +9,21 @@ import { Component } from '@angular/core';
 })
 export class EstadoServidorComponent {
 
-  estadoActual = 'online';
+  estadoActual:'online'|'offline'|'unknow' = 'unknow';
+
+  constructor() {
+  setInterval(() => {
+    const rnd = Math.random();
+    if (rnd > 0.5) {
+      this.estadoActual = 'online';
+    } else if (rnd > 0.1) {
+      this.estadoActual = 'offline';
+    } else {
+      this.estadoActual = 'unknow';
+    }
+  }, 3000);
+}
+
 
 
 }

@@ -1,6 +1,13 @@
-  
-        <div>
-          @if (estadoActual === 'online') {
+
+<div [class]="{
+  estado: true,
+  'estado-online': estadoActual=== 'online',
+    'estado-offline': estadoActual=== 'offline',
+        'estado-unkown': estadoActual=== 'unkown',
+
+
+}">
+   @if (estadoActual === 'online') {
             <p>Los servidores están conectados</p>
             <p>Todos los sistemas están operativos.</p>
           } @else if (estadoActual === 'offline') {
@@ -10,5 +17,9 @@
             <p>El estado del servidor es desconocido</p>
             <p>Falló el reconocimiento del servidor.</p>
           }
-        </div>
-    
+</div>
+        
+       
+        
+
+
